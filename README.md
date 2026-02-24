@@ -41,13 +41,9 @@ The following **additional** features are implemented:
 - [x] 3D card flip animation using rotation3DEffect
 - [x] Dark gradient theme with glowing card shadows
 
-## Video Walkthrough
+**Watch the Demo / View Discussion:**  
+https://github.com/Aaryanpanthi/MemoryGame/issues/1
 
-https://github.com/Aaryanpanthi/MemoryGame/issues/1 
-
-## Notes
-
-Describe any challenges encountered while building the app.
 
 ## License
 
