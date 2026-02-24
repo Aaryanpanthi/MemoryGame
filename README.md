@@ -4,7 +4,7 @@ Submitted by: **Aaryan Panthi**
 
 **Memory Game** is an app that challenges users to find matching pairs of cards in a grid. Cards start face-down and players flip two at a time, trying to find matches. Matched pairs disappear, and the goal is to clear all cards from the board.
 
-Time spent: **X** hours spent in total
+Time spent: 5 hours spent in total
 
 ## Required Features
 
@@ -43,11 +43,7 @@ The following **additional** features are implemented:
 
 ## Video Walkthrough
 
-Here's a walkthrough of implemented user stories:
-
-Here is a reminder on how to embed Loom videos on GitHub. Feel free to remove this reminder once you upload your README. 
-
-[Guide](https://www.youtube.com/watch?v=GA92eKlYio4) .
+https://github.com/Aaryanpanthi/MemoryGame/issues/1 
 
 ## Notes
 
